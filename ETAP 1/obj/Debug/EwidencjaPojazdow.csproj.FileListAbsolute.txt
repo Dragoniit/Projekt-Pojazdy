@@ -1,0 +1,10 @@
+C:\Users\Piotr\source\repos\EwidencjaPojazdow\bin\Debug\EwidencjaPojazdow.exe.config
+C:\Users\Piotr\source\repos\EwidencjaPojazdow\bin\Debug\EwidencjaPojazdow.exe
+C:\Users\Piotr\source\repos\EwidencjaPojazdow\bin\Debug\EwidencjaPojazdow.pdb
+C:\Users\Piotr\source\repos\EwidencjaPojazdow\obj\Debug\EwidencjaPojazdow.csproj.AssemblyReference.cache
+C:\Users\Piotr\source\repos\EwidencjaPojazdow\obj\Debug\EwidencjaPojazdow.Form1.resources
+C:\Users\Piotr\source\repos\EwidencjaPojazdow\obj\Debug\EwidencjaPojazdow.Properties.Resources.resources
+C:\Users\Piotr\source\repos\EwidencjaPojazdow\obj\Debug\EwidencjaPojazdow.csproj.GenerateResource.cache
+C:\Users\Piotr\source\repos\EwidencjaPojazdow\obj\Debug\EwidencjaPojazdow.csproj.CoreCompileInputs.cache
+C:\Users\Piotr\source\repos\EwidencjaPojazdow\obj\Debug\EwidencjaPojazdow.exe
+C:\Users\Piotr\source\repos\EwidencjaPojazdow\obj\Debug\EwidencjaPojazdow.pdb
